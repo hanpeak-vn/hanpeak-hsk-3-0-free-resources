@@ -1,1 +1,28 @@
-# hanpeak-hsk-3-0-free-resources
+# Free HSK 3.0 & Mandarin Chinese Study Tools (2026–2027)
+
+A curated open directory of free, browser-based Mandarin Chinese & HSK 3.0 (Levels 1–6 & HSKK 3–6) practice tools with zero sign-up required, maintained by [Hanpeak](https://hanpeak.vn/en/).
+
+## Free Browser Tools (English)
+- **[Chinese Word Counter & HSK Essay Length Checker](https://hanpeak.vn/en/tools/chinese-word-counter)** — Count Hanzi, segmented words, unique characters, reading/speaking time & HSK 4–6 essay targets.
+- **[Hanzi to Pinyin & Zhuyin Converter](https://hanpeak.vn/en/tools/hanzi-to-pinyin)** — Tone marks, real tone sandhi, polyphone detection & native TTS audio.
+- **[Printable A4 Hanzi Writing Sheet Generator](https://hanpeak.vn/en/tools/hanzi-writing-sheet-generator)** — MiZiGe / TianZiGe grids with stroke order & zero watermarks.
+- **[Chinese Listening & Dictation Practice (60 Studio Clips)](https://hanpeak.vn/en/tools/chinese-dictation-practice)** — HSK 1–3 & exam sentences with 0.75x/1x/1.25x speed and live diff grading.
+- **[Interactive Chinese Popup Reader + Anki Export](https://hanpeak.vn/en/tools/chinese-text-reader)** — Click-to-translate HSK 1–4 passages or custom text & export `.tsv` for Anki.
+- **[Chinese Stroke Order Animator](https://hanpeak.vn/en/tools/chinese-stroke-order)** — Step-by-step animated stroke order & interactive drawing quiz.
+- **[Chinese 4-Tone Ear Trainer](https://hanpeak.vn/en/tools/chinese-tone-trainer)** — 20 studio Mandarin clips with weak-tone diagnostics.
+- **[Chinese Name Generator](https://hanpeak.vn/en/tools/chinese-name-generator)** — Simplified & Traditional Hanzi, Pinyin, meanings & PNG name card.
+- **[Simplified <-> Traditional Converter](https://hanpeak.vn/en/tools/simplified-to-traditional)** — Side-by-side diff highlighting & CSV export.
+- **[Chinese Number & Financial 大写 Converter](https://hanpeak.vn/en/tools/chinese-number-converter)** — Standard Hanzi, formal CNY banking numerals, dates & time.
+- **[Pinyin Number to Tone Mark Converter](https://hanpeak.vn/en/tools/pinyin-tone-converter)** — Convert `ni3 hao3` <-> `nǐ hǎo` with a 1-click tone keyboard.
+
+## HSK 3.0 & HSKK 3.0 Guides (2026–2027)
+- [HSK 3.0 Changes (2026–2027) Complete Guide (EN)](https://hanpeak.vn/en/guides/hsk-3-0-changes-2026-2027)
+- [HSK 1–6 Vocabulary Word Lists & PDF (EN)](https://hanpeak.vn/en/guides/hsk-1-to-6-vocabulary-pdf-word-list)
+- [Cấu trúc đề thi HSKK 3.0 (Cấp 3–6) mới nhất (VI)](https://hanpeak.vn/blog/giao-tiep/cau-truc-de-thi-hskk-3-0-cap-3-4-5-6)
+- [Tổng hợp đề thi thật HSKK 3.0 ngày 13/12/2026 (VI)](https://hanpeak.vn/blog/giao-tiep/tong-hop-de-thi-hskk-3-0-ngay-13-12-2026)
+- [Công cụ tính ngày có điểm HSK & HSKK 3.0 (VI)](https://hanpeak.vn/hoc/phat-am/tinh-ngay-co-diem-hsk-hskk-3-0)
+- [Đề thi thử HSK 3 có đáp án & audio (VI)](https://hanpeak.vn/blog/cach-hoc/de-thi-thu-hsk-3-co-dap-an)
+- [Thi HSK ở đâu? 8 Điểm thi HSK tại Việt Nam (VI)](https://hanpeak.vn/blog/cach-hoc/dia-diem-thi-hsk-tai-viet-nam)
+
+## Interactive Practice Web App
+- [Hanpeak Study Web (Guest Mode — No Sign-Up)](https://study.hanpeak.vn/learning-path) — 5,922 HSK 3.0 FSRS flashcards, timed HSK mock exams, AI speaking & 114+ graded bilingual news articles.

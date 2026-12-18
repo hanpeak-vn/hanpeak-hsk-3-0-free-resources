@@ -20,6 +20,8 @@ A curated open directory of free, browser-based Mandarin Chinese & HSK 3.0 (Leve
 - [HSK 1–6 Vocabulary Word Lists & PDF (EN)](https://hanpeak.vn/en/guides/hsk-1-to-6-vocabulary-pdf-word-list)
 - [HSKK 3.0 Speaking Exam (Levels 3–6): Complete Format & Prep Guide (EN)](https://hanpeak.vn/en/guides/hskk-3-0-speaking-exam-guide-2026-2027)
 - [Chinese Character Count & HSK 4–6 Essay Length Guide (EN)](https://hanpeak.vn/en/guides/chinese-character-count-hsk-essay-guide)
+- [Chinese Stroke Order: 7 Essential Rules & Interactive Practice](https://hanpeak.vn/en/guides/chinese-stroke-order-7-rules-guide)
+- [Complete Hanzi Guide for Beginners: Radicals & Character Logic](https://hanpeak.vn/en/guides/complete-hanzi-guide-for-beginners)
 - [Cấu trúc đề thi HSKK 3.0 (Cấp 3–6) mới nhất (VI)](https://hanpeak.vn/blog/giao-tiep/cau-truc-de-thi-hskk-3-0-cap-3-4-5-6)
 - [Tổng hợp đề thi thật HSKK 3.0 ngày 13/12/2026 (VI)](https://hanpeak.vn/blog/giao-tiep/tong-hop-de-thi-hskk-3-0-ngay-13-12-2026)
 - [Lịch thi & Cách đăng ký HSK 2027 tại HANU, ULIS, HCMUE, Thái Nguyên (VI)](https://hanpeak.vn/blog/cach-hoc/lich-thi-hsk-2027-hanu-ulis-hcmue-thai-nguyen)
@@ -28,6 +30,9 @@ A curated open directory of free, browser-based Mandarin Chinese & HSK 3.0 (Leve
 - [Công cụ tính ngày có điểm HSK & HSKK 3.0 (VI)](https://hanpeak.vn/hoc/phat-am/tinh-ngay-co-diem-hsk-hskk-3-0)
 - [Đề thi thử HSK 3 có đáp án & audio (VI)](https://hanpeak.vn/blog/cach-hoc/de-thi-thu-hsk-3-co-dap-an)
 - [Thi HSK ở đâu? 8 Điểm thi HSK tại Việt Nam (VI)](https://hanpeak.vn/blog/cach-hoc/dia-diem-thi-hsk-tai-viet-nam)
+- [100 Tên Tiếng Trung Hay Cho Nữ & Nam (Pinyin, Ý Nghĩa)](https://hanpeak.vn/blog/chu-han/ten-tieng-trung-hay-cho-nu-va-nam)
+- [Bảng 50 Họ Việt Nam Sang Tiếng Trung Chuẩn Hán Việt](https://hanpeak.vn/blog/chu-han/bang-50-ho-viet-nam-sang-tieng-trung)
+- [Cách Gõ Chữ ü (U Hai Chấm) & 36 Vận Mẫu Tiếng Trung](https://hanpeak.vn/blog/phat-am/bang-van-mau-tieng-trung-va-cach-go-chu-u-hai-cham)
 
 ## Interactive Practice Web App
 - [Hanpeak Study Web (Guest Mode — No Sign-Up)](https://study.hanpeak.vn/learning-path) — 5,922 HSK 3.0 FSRS flashcards, timed HSK mock exams, AI speaking & 114+ graded bilingual news articles.

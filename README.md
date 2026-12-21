@@ -22,6 +22,8 @@ A curated open directory of free, browser-based Mandarin Chinese & HSK 3.0 (Leve
 - [Chinese Character Count & HSK 4–6 Essay Length Guide (EN)](https://hanpeak.vn/en/guides/chinese-character-count-hsk-essay-guide)
 - [Chinese Stroke Order: 7 Essential Rules & Interactive Practice](https://hanpeak.vn/en/guides/chinese-stroke-order-7-rules-guide)
 - [Complete Hanzi Guide for Beginners: Radicals & Character Logic](https://hanpeak.vn/en/guides/complete-hanzi-guide-for-beginners)
+- [Free Mandarin Tone & Pronunciation AI Checker Guide](https://hanpeak.vn/en/guides/mandarin-tone-pronunciation-ai-checker-guide)
+- [Free HSK 3.0 Mock Tests Online (HSK 1–6 Timed Practice)](https://hanpeak.vn/en/guides/free-hsk-3-0-mock-test-online-guide)
 - [Cấu trúc đề thi HSKK 3.0 (Cấp 3–6) mới nhất (VI)](https://hanpeak.vn/blog/giao-tiep/cau-truc-de-thi-hskk-3-0-cap-3-4-5-6)
 - [Tổng hợp đề thi thật HSKK 3.0 ngày 13/12/2026 (VI)](https://hanpeak.vn/blog/giao-tiep/tong-hop-de-thi-hskk-3-0-ngay-13-12-2026)
 - [Lịch thi & Cách đăng ký HSK 2027 tại HANU, ULIS, HCMUE, Thái Nguyên (VI)](https://hanpeak.vn/blog/cach-hoc/lich-thi-hsk-2027-hanu-ulis-hcmue-thai-nguyen)
@@ -33,6 +35,9 @@ A curated open directory of free, browser-based Mandarin Chinese & HSK 3.0 (Leve
 - [100 Tên Tiếng Trung Hay Cho Nữ & Nam (Pinyin, Ý Nghĩa)](https://hanpeak.vn/blog/chu-han/ten-tieng-trung-hay-cho-nu-va-nam)
 - [Bảng 50 Họ Việt Nam Sang Tiếng Trung Chuẩn Hán Việt](https://hanpeak.vn/blog/chu-han/bang-50-ho-viet-nam-sang-tieng-trung)
 - [Cách Gõ Chữ ü (U Hai Chấm) & 36 Vận Mẫu Tiếng Trung](https://hanpeak.vn/blog/phat-am/bang-van-mau-tieng-trung-va-cach-go-chu-u-hai-cham)
+- [Hướng Dẫn Đăng Ký Thi HSK Online: chinesetest.cn & hsk.tnue.edu.vn](https://hanpeak.vn/blog/cach-hoc/huong-dan-dang-ky-thi-hsk-online-chinesetest-va-tnue)
+- [Mẫu Tự Giới Thiệu Bản Thân Phỏng Vấn Công Ty Trung Quốc (1–2 Phút + Audio)](https://hanpeak.vn/blog/giao-tiep/gioi-thieu-ban-than-phong-van-cong-ty-trung-quoc)
+- [Tổng Hợp 5.000+ Từ Vựng Tiếng Trung HSK 3.0 PDF (Full Cấp 1–6)](https://hanpeak.vn/blog/cach-hoc/tong-hop-5000-tu-vung-hsk-3-0-pdf)
 
 ## Interactive Practice Web App
 - [Hanpeak Study Web (Guest Mode — No Sign-Up)](https://study.hanpeak.vn/learning-path) — 5,922 HSK 3.0 FSRS flashcards, timed HSK mock exams, AI speaking & 114+ graded bilingual news articles.
